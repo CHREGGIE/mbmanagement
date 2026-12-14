@@ -177,6 +177,7 @@ The existing Bridgeport and West Haven pages are the model: each is **genuinely 
 - 2026-10-28: site-wide JSON-LD replaced (`paste-ready/02`, incl. hours); Business Information filled (Suite 205); Squarespace demo social links removed. Rich Results: our block valid; Squarespace's auto Organization block stays "Unnamed item" (not editable, harmless).
 - 2026-10-28: URL mappings live: `/pricing` and `/rental-property-management` 301 → `/property-management-services`.
 - 2026-10-29: footer About → `/about-us`, Contact → `/contact-us` live on all pages; no squarespace.com links remain.
+- 2026-12-14 (live check): homepage rewrite (`06`) is live, except the H2 typo "Property Managements Services" and no meta description; its New Haven link points to the unbuilt `/property-management-new-haven-ct` (404). NOT yet done: city-page fixes (`05`), titles/metas (`04`), per-page schema (`03`), contact copy (`07`), services page, New Haven page (`08`), newsletter warning, footer "New haven/East haven". Technical still clean (200s, no noindex, canonicals OK).
 - Still open from the quick list: Business Info line 1 "Church Street" → "Church St".
 
 ## 9. What's been verified vs. assumed
