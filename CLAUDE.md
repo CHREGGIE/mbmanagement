@@ -169,6 +169,8 @@ The existing Bridgeport and West Haven pages are the model: each is **genuinely 
 10. **Homepage "Off market sale" card:** what is the service, or remove it? (`paste-ready/06-homepage.md`)
 11. **New Haven page claims:** rental-licensing scope, licensing/lead service claims, in-person meetings, which neighborhoods MB actually manages in (`paste-ready/08-new-haven-page.md`, bottom).
 12. **East Haven FAQ lists Short Beach**, which is in Branford. Keep as "nearby" or remove?
+13. **GBP storefront vs. service-area:** is Suite 205 staffed during posted hours with "MB Mgmt Services" signage? (`paste-ready/09`, Step 0)
+14. **Opening date** (month/year) for GBP, and whether a GBP already exists to claim.
 
 ---
 
@@ -178,6 +180,7 @@ The existing Bridgeport and West Haven pages are the model: each is **genuinely 
 - 2026-10-28: URL mappings live: `/pricing` and `/rental-property-management` 301 → `/property-management-services`.
 - 2026-10-29: footer About → `/about-us`, Contact → `/contact-us` live on all pages; no squarespace.com links remain.
 - 2026-12-14 (live check): homepage rewrite (`06`) is live, except the H2 typo "Property Managements Services" and no meta description; its New Haven link points to the unbuilt `/property-management-new-haven-ct` (404). NOT yet done: city-page fixes (`05`), titles/metas (`04`), per-page schema (`03`), contact copy (`07`), services page, New Haven page (`08`), newsletter warning, footer "New haven/East haven". Technical still clean (200s, no noindex, canonicals OK).
+- 2026-12-14: drafted GBP setup (`09`) and citation list + tracker (`10`); awaiting Greg to create/verify.
 - Still open from the quick list: Business Info line 1 "Church Street" → "Church St".
 
 ## 9. What's been verified vs. assumed
